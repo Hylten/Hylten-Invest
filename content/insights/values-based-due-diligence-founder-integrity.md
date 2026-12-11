@@ -94,7 +94,7 @@ THE FURNACE TEST The most revealing question in all of values‑based due dilige
 
 No covenant, no capital. IX. THE ECCLESIASTICAL PARALLEL The ancient principles are clear. "He that is faithful in that which is least is faithful also in much." - Luke 16:10 The founder who shortcuts the small will shortcut the large.
 
-The founder who keeps covenant in obscurity will keep covenant in prosperity. That is the entire risk model. Truth precedes scaling. INTERNAL BYPASS - EXTENDED ANALYSIS AND SYNTHESIS Now the structural integration.
+The founder who keeps covenant in obscurity will keep covenant in prosperity. That is the entire risk model. Truth precedes scaling. Now the structural integration.
 
 Depth, jurisdictional dynamics, lineage. Founders with high integrity create stable economic ecosystems. Their companies function as moral engines, not merely commercial machines. They attract better talent.
 

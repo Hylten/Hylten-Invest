@@ -1,13 +1,13 @@
 ---
 title: "Designing the Resilient Family Office Balance Sheet"
 slug: "designing-the-resilient-family-office-balance-sheet"
-description: "A high authority exploration of liquidity engineering and asset based [Capital Structuring](https://hylten.github.io/Roials Capital/) for HNWI and UHNW families seeking structural resilience."
+description: "A high authority exploration of liquidity engineering and asset based [Capital Structuring](https://hylten.github.io/Roials-Capital/) for HNWI and UHNW families seeking structural resilience."
 date: "2026-02-27"
 tags: []
 categories: ["Insights"]
 canonical_url: "https://hylten.github.io/Hylten-Invest/insights/designing-the-resilient-family-office-balance-sheet/"
 meta_title: "Designing the Resilient Family Office Balance Sheet"
-meta_description: "A high authority exploration of liquidity engineering and asset based [Capital Structuring](https://hylten.github.io/Roials Capital/) for HNWI and UHNW families seeking structural resilience."
+meta_description: "A high authority exploration of liquidity engineering and asset based [Capital Structuring](https://hylten.github.io/Roials-Capital/) for HNWI and UHNW families seeking structural resilience."
 featured_image: ""
 draft: false
 author: "Jonas Hyltén"
